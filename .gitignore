@@ -1,0 +1,4 @@
+# Ignore dependencies folder in both projects
+frontend/node_modules
+backend/node_modules
+
